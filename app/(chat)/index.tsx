@@ -9,7 +9,7 @@ export default function Index() {
         alignItems: "center",
       }}
     >
-      <Text>Edit app/index.tsx what up to edit this screen.</Text>
+      <Text>Chat</Text>
     </View>
   );
 }

@@ -1,15 +1,14 @@
-import { Text, View } from "react-native";
+import { Text } from "@/components/Text";
+import { SafeAreaView, View } from "react-native";
 
 export default function Index() {
   return (
-    <View
+    <SafeAreaView
       style={{
         flex: 1,
-        justifyContent: "center",
-        alignItems: "center",
       }}
     >
-      <Text>Edit app/index.tsx to yy edit this screen.</Text>
-    </View>
+      <Text>auth</Text>
+    </SafeAreaView>
   );
 }
